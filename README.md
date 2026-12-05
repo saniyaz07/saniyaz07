@@ -1,5 +1,5 @@
 # 💫 About Me:
-- 🎓 Final-year B.E. student in Computer Science & Engineering (Data Science) at St. Vincent Pallotti College of Engineering and Technology.<br>- 💻 Work mainly with Python, SQL, and Machine Learning.<br>- 📊 Have worked on data analysis, predictive modelling, and AI/ML projects.<br>- 🏥 Completed an internship at Lok Biradari Prakalp (Baba Amte's initiative), working with hospital data and PostgreSQL.<br>- 🚀 Also have startup internship experience and enjoy building practical projects.<br>- 🌱 Currently exploring AI/ML, Deep Learning, APIs, and real-world software applications.
+🎓 Final-year B.E. student in Computer Science & Engineering (Data Science) at St. Vincent Pallotti College of Engineering and Technology.<br>- 💻 Work mainly with Python, SQL, and Machine Learning.<br>- 📊 Have worked on data analysis, predictive modelling, and AI/ML projects.<br>- 🏥 Completed an internship at Lok Biradari Prakalp (Baba Amte's initiative), working with hospital data and PostgreSQL.<br>- 🚀 Also have startup internship experience and enjoy building practical projects.<br>- 🌱 Currently exploring AI/ML, Deep Learning, APIs, and real-world software applications.
 
 
 ## 🌐 Socials:
